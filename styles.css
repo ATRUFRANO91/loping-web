@@ -38,7 +38,6 @@ a {
 }
 img {
   max-width: 100%;
-  height: auto;
   display: block;
 }
 .wrap {
@@ -363,6 +362,13 @@ details.faq p {
     padding: 28px;
   }
 }
-.logo b {
-  font-weight: inherit;
-}
+
+/* Show whole actual screenshots, including native map attribution. */
+.feature img{width:100%;height:auto;aspect-ratio:auto;object-fit:contain}.phone img{width:100%;height:auto}
+/* Wrap footer links within even the narrowest phone layout. */
+footer.site .wrap>div{min-width:0;max-width:100%}footer.site .wrap>div:last-child{display:flex;flex-wrap:wrap;gap:10px 18px}footer.site a{margin-right:0;overflow-wrap:anywhere}
+/* Release accessibility: keep keyboard navigation visible without changing the design. */
+.skip-link{position:absolute;left:16px;top:-80px;z-index:1000;background:var(--lime);color:var(--bg);padding:10px 16px;border-radius:8px}.skip-link:focus{top:8px}:focus-visible{outline:3px solid var(--lime);outline-offset:4px}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Keep linked age guidance visible below the sticky navigation. */
+#age{scroll-margin-top:84px}
