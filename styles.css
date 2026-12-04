@@ -362,3 +362,6 @@ details.faq p {
     padding: 28px;
   }
 }
+.logo b {
+  font-weight: inherit;
+}
