@@ -372,3 +372,7 @@ footer.site .wrap>div{min-width:0;max-width:100%}footer.site .wrap>div:last-chil
 
 /* Keep linked age guidance visible below the sticky navigation. */
 #age{scroll-margin-top:84px}
+
+/* App Store links: a lime menu link, and a centered closing call to action. */
+nav.site a.get{color:var(--lime)}
+section.get-app > .wrap{text-align:center}section.block.get-app > .wrap > p.sub{margin:0 auto 28px}
